@@ -1,0 +1,217 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  transition: 0.3s;
+}
+
+body {
+  background: linear-gradient(135deg, #4481eb, #04befe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+/* Container */
+.todo-container {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  width: 380px;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  color: #4481eb;
+  margin-bottom: 15px;
+}
+
+#themeToggle {
+  background: #4481eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 5px 10px;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #4481eb;
+  border-radius: 8px;
+  outline: none;
+}
+
+#addBtn {
+  background-color: #4481eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-left: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#addBtn:hover {
+  background-color: #3565b0;
+}
+
+/* Filter Section */
+.filter-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.filter {
+  border: 1px solid #4481eb;
+  background: transparent;
+  color: #4481eb;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter.active, .filter:hover {
+  background: #4481eb;
+  color: white;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+li {
+  background-color: #f2f2f2;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+  background-color: #e0e0e0;
+}
+
+li input.edit-input {
+  width: 70%;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #4481eb;
+  outline: none;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+button.deleteBtn, button.editBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button.deleteBtn {
+  color: red;
+}
+
+button.editBtn {
+  color: #4481eb;
+}
+
+/* Progress Bar */
+.progress-section {
+  margin-top: 15px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #dcdcdc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #4481eb;
+  transition: width 0.4s ease;
+}
+
+#progressText {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #111;
+}
+
+body.dark .todo-container {
+  background: #222;
+  color: white;
+}
+
+body.dark #taskInput {
+  border-color: #888;
+  background: #333;
+  color: white;
+}
+
+body.dark li {
+  background: #333;
+  color: white;
+}
+
+body.dark li.completed {
+  background: #444;
+  color: #bbb;
+}
+
+body.dark .filter {
+  border-color: #999;
+  color: #ccc;
+}
+
+body.dark .filter.active {
+  background: #888;
+}
+
+body.dark #addBtn, body.dark #themeToggle {
+  background: #666;
+}
+
+body.dark .progress-bar {
+  background: #333;
+}
